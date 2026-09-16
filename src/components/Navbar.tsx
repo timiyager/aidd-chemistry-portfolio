@@ -7,7 +7,7 @@ const links = [
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-20 border-b border-white/10 bg-slate-950/70 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-white/10 bg-slate-950">
       <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
         <a href="#top" className="flex items-center gap-2 font-semibold text-white">
           <img src="/molecule.svg" alt="" className="h-7 w-7" />

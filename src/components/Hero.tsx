@@ -9,9 +9,7 @@ export default function Hero() {
 
         <h1 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white md:text-6xl">
           Designing better medicines with{' '}
-          <span className="bg-gradient-to-r from-brand-300 via-cyan-300 to-violet-300 bg-clip-text text-transparent">
-            machine learning &amp; chemistry
-          </span>
+          <span className="text-brand-300">machine learning &amp; chemistry</span>
         </h1>
 
         <p className="max-w-2xl text-lg text-slate-300">
